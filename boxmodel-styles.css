@@ -1,0 +1,29 @@
+/*Contenedor principal*/
+.flex-container {
+  display: flex;
+  justify-content: space-around; 
+  flex-wrap: wrap; 
+  margin: 20px;
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+
+/*Estilo base para todas las tarjetas*/
+.tarjeta {
+  width: 200px; 
+  margin: 10px; 
+  border-radius: 8px;
+  text-align: center;
+  background-color: #fff;
+}
+
+/*Estilo de borde y sombra*/
+.con-border {
+  border: 2px solid #333;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+/*Estilo del contenido interno*/
+.con-content {
+  padding: 20px;
+}
