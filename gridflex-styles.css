@@ -5,17 +5,16 @@ body {
     "nav nav"
     "main aside"
     "footer footer";
-  grid-template-columns: 3fr 1fr; /* Main más ancho que aside */
-  grid-template-rows: auto auto 1fr auto; /* filas automáticas, main flexible */
+  grid-template-columns: 3fr 1fr; 
+  grid-template-rows: auto auto 1fr auto; 
   gap: 20px;
   margin: 0;
   padding: 20px;
-  background-color: #d3d3d3; /* gris */
+  background-color: #d3d3d3; 
   font-family: Arial, sans-serif;
-  text-align: left; /* texto centrado globalmente */
+  text-align: left; 
 }
 
-/* Áreas del grid */
 header {
   grid-area: header;
   background-color: #f7f7f7;
@@ -33,9 +32,9 @@ nav {
 
 main {
   grid-area: main;
-  display: flex;       /* Flex para artículos */
-  justify-content: flex-start; /* Pegados horizontalmente, uno tras otro */
-  gap: 20px;            /* espacio entre artículos */
+  display: flex;       
+  justify-content: flex-start; 
+  gap: 20px;            
   align-items: flex-start;
 }
 
